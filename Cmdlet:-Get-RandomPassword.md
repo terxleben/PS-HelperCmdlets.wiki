@@ -5,6 +5,7 @@ Parameters:
 * **NonAlphaNumericCount**: Number of Non/Alpha
 * **AsPlainText**: True/False to return password as plain text. Default = SecureString
 
+Examples:
 
         Example 1:
         Get-RandomPassword -Length 20 -NonAlphaNumericCount 10
